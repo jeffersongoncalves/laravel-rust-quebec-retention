@@ -2,6 +2,10 @@
 
 # Laravel Rust Quebec Retention
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-quebec-retention?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-retention/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-quebec-retention/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-quebec-retention/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-quebec-retention?style=flat-square)](LICENSE.md)
+
 Quebec Law 25 retention (s. 23: destroy or anonymize once the purposes are achieved) for [Laravel for Rust](https://laravel.com/rust). Once the purposes for which personal information was collected are achieved, it must be destroyed or anonymized: this crate reads the retention period declared on each [laravel-rust-quebec](https://github.com/jeffersongoncalves/laravel-rust-quebec) field and, once it ends, anonymizes that column with the column's own strategy.
 
 - **Per column:** `name` can expire after 1 year while `email` lasts 2.
