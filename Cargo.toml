@@ -1,0 +1,18 @@
+[package]
+name = "laravel-rust-quebec-retention"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Quebec Law 25 retention (s. 23: destroy or anonymize once the purposes are achieved) for Laravel for Rust: anonymize personal data when its retention period ends, daily, with tombstones and re-apply after a backup restore"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-quebec-retention"
+keywords = ["laravel", "quebec", "retention", "privacy", "anonymization"]
+
+[dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
+laravel-rust-privacy = { git = "https://github.com/jeffersongoncalves/laravel-rust-privacy" }
+
+[dev-dependencies]
+laravel-rust = { version = "0.2.0", default-features = false, features = ["database-sqlite"] }
+laravel-rust-quebec = { git = "https://github.com/jeffersongoncalves/laravel-rust-quebec" }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
